@@ -1,0 +1,1 @@
+ForHumanity Inc is a 501 (c) (3) public charity                            [ForHumanity Home Page](https://forhumanity.center)
